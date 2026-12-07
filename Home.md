@@ -403,3 +403,16 @@ Use the following hand-offs so that each person's work can connect cleanly.
 7. Save a job and update its application status
 
 > **Team success principle:** Each member owns their assigned module, but the project is complete only when all modules work together as one connected application.
+
+## Team and task board
+
+| Member | Part |
+| --- | --- |
+| R. Krishna Ananth | Frontend (issues #2 to #9) |
+| J. Jophine Silvya | Backend and database (issues #10 to #17) |
+| M. Maharaja | Resume reading and AI (issues #18 to #24) |
+| S. Siva | Jobs and matching (issues #25 to #32) |
+
+Whole team: kickoff (#1) and final testing and demo (#33).
+
+Tasks are on the project board: Project 6 in the Thoorigai-Infotech-Academy organisation.
